@@ -1,0 +1,6 @@
+﻿equipo_id,tiempo_falla_real,tiempo_observado,evento,estado,ubicacion,fabricante
+JUK-03,633.3,633.3,1.0,Fallado,,8-Mar-25
+JUK-03,196.0,196.0,1.0,Fallado,,19-Abr-25
+JUK-03,353.0,353.0,1.0,Fallado,,30-Jun-25
+JUK-03,351.3,351.3,1.0,Fallado,,14-Jul-25
+JUK-03,5200.0,5000,0,Operando,,10-Dic-25
